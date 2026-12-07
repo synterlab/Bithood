@@ -61,6 +61,17 @@
       sn.textContent = name;
       sb.textContent = 'Bounty Index ' + (bi < 10 ? '0' + bi : bi) + ' · ' + cls;
       sn.classList.remove('on'); sb.classList.remove('on'); void sn.offsetWidth;
+      // count-up bounty index
+      var t0 = null; function cup(ts){ if(!t0) t0 = ts; var k = Math.min((ts - t0)/650, 1); var cur = Math.round(bi * k);
+        sb.textContent = 'Bounty Index ' + (cur < 10 ? '0' + cur : cur) + ' · ' + cls; if (k < 1) requestAnimationFrame(cup); }
+      requestAnimationFrame(cup);
+      // lime spark burst
+      var sp = document.getElementById('sparks');
+      if (sp) { sp.innerHTML = ''; for (var s2 = 0; s2 < 16; s2++) { var it = document.createElement('i');
+        var ang = (s2 / 16) * 6.283 + Math.random() * 0.4, dist = 60 + Math.random() * 90;
+        it.style.setProperty('--dx', Math.cos(ang) * dist + 'px'); it.style.setProperty('--dy', Math.sin(ang) * dist + 'px');
+        it.style.animationDelay = (Math.random() * 0.12) + 's'; sp.appendChild(it); }
+        sp.classList.remove('go'); void sp.offsetWidth; sp.classList.add('go'); }
       sn.classList.add('on'); sb.classList.add('on');
       last = { name: name, bi: bi, cls: cls };
       share.classList.add('on');
@@ -99,3 +110,45 @@
     });
   }
 })();
+
+  // reading progress ring
+  var ring = document.getElementById('ring'), fg = document.getElementById('ringFg');
+  if (ring && fg) {
+    var CIRC = 138.2;
+    function upd() {
+      var h = document.documentElement, max = h.scrollHeight - h.clientHeight;
+      var k = max > 0 ? (h.scrollTop / max) : 0;
+      fg.style.strokeDashoffset = String(CIRC * (1 - k));
+      ring.classList.toggle('on', h.scrollTop > 300);
+    }
+    addEventListener('scroll', upd, { passive: true }); upd();
+  }
+
+  // wall of 4,444 nails
+  var wg = document.getElementById('wallGrid');
+  if (wg) {
+    var gx = wg.getContext('2d'), COLS = 52, CELL = 10, TOTAL = 4444;
+    var started = false;
+    function draw(upto) {
+      gx.clearRect(0, 0, wg.width, wg.height);
+      for (var i = 0; i < TOTAL; i++) {
+        if (i >= upto) { gx.fillStyle = 'rgba(233,220,192,.10)'; }
+        else if (i < 444) gx.fillStyle = '#c9a227';
+        else if (i < 2444) gx.fillStyle = '#ccff00';
+        else gx.fillStyle = '#e9dcc0';
+        var x = (i % COLS) * CELL, y = Math.floor(i / COLS) * CELL;
+        gx.fillRect(x + 1, y + 1, CELL - 2, CELL - 2);
+      }
+    }
+    draw(0);
+    var gio = ('IntersectionObserver' in window) ? new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting || started) return; started = true;
+        var t0 = null;
+        function step(ts) { if (!t0) t0 = ts; var k = Math.min((ts - t0) / 2200, 1);
+          draw(Math.round(TOTAL * (1 - Math.pow(1 - k, 2)))); if (k < 1) requestAnimationFrame(step); }
+        requestAnimationFrame(step); gio.unobserve(wg);
+      });
+    }, { threshold: 0.3 }) : null;
+    if (gio) gio.observe(wg); else draw(TOTAL);
+  }
