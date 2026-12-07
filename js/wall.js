@@ -133,8 +133,9 @@
       gx.clearRect(0, 0, wg.width, wg.height);
       for (var i = 0; i < TOTAL; i++) {
         if (i >= upto) { gx.fillStyle = 'rgba(233,220,192,.10)'; }
-        else if (i < 444) gx.fillStyle = '#c9a227';
-        else if (i < 2444) gx.fillStyle = '#ccff00';
+        else if (i < 200) gx.fillStyle = '#c9a227';
+        else if (i < 644) gx.fillStyle = '#8fae4c';
+        else if (i < 2544) gx.fillStyle = '#ccff00';
         else gx.fillStyle = '#e9dcc0';
         var x = (i % COLS) * CELL, y = Math.floor(i / COLS) * CELL;
         gx.fillRect(x + 1, y + 1, CELL - 2, CELL - 2);
