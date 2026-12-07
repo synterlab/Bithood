@@ -12,10 +12,11 @@ Each specimen is graded by Bounty Index (01 to 99) into one of four classes.
 
 ## Mint
 - Venue: OpenSea (SeaDrop), chain: Robinhood Chain
-- Phase 1 GTD: 444 seats, free plus gas, max 1 per wallet
-- Phase 2 WL FCFS: 2,000 seats, free plus gas, max 1 per wallet, first come first served
-- Phase 3 Public: 2,000 seats, price posted ahead of opening, max 5 per wallet
-- No community partner phase exists.
+- Phase 1 GTD: 200 seats, free plus gas, max 1 per wallet, recorded for top buyers across 20 named collections
+- Phase 2 WL: 444 seats, free plus gas, max 1 per wallet, recorded through event and collab drop wallet rounds on X
+- Phase 3 WL FCFS: 1,900 seats, free plus gas, max 1 per wallet, first come first served
+- Phase 4 Public: 1,900 seats, price posted ahead of opening, max 5 per wallet
+- Eligibility check: https://bithood.xyz/mint.html#check
 - Drop day and phase times are announced on X at @bithoodNFT_ and on https://bithood.xyz/mint.html
 
 ## Official links
