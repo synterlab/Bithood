@@ -6,8 +6,8 @@
 - Chain: Robinhood Chain
 - Mint venue: OpenSea (SeaDrop)
 - Classes: Pickpocket (BI 01-39, 2,222), Bandit (BI 40-69, 1,333), Outlaw (BI 70-89, 778), Legend (BI 90-99, 111)
-- Phases: GTD 444 free plus gas; WL FCFS 2,000 free plus gas; Public 2,000 price posted pre-open
-- No community partner phase. No token.
+- Phases: GTD 200 free plus gas; WL 444 free plus gas; WL FCFS 1,900 free plus gas; Public 1,900 price posted pre-open
+- No token.
 
 ## Pages
 - Home: https://bithood.xyz/
