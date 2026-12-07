@@ -208,3 +208,15 @@ section{scroll-margin-top:86px}
 .ally .an{display:block;padding:9px 10px 0;color:var(--cream);font-size:13px;font-weight:700;letter-spacing:.05em;line-height:1.35}
 .ally .ah{display:block;padding:1px 10px 10px;color:var(--lime-soft);font-size:11.5px;letter-spacing:.03em}
 .allynote{text-align:center;margin-top:18px;font-size:11px;letter-spacing:.18em;color:var(--mut);text-transform:uppercase}
+
+/* eligibility checker */
+.checkform{display:flex;gap:10px;max-width:560px;margin:26px auto 0;flex-wrap:wrap;justify-content:center}
+.checkform input{flex:1 1 300px;background:rgba(8,12,8,.6);border:1px solid rgba(201,162,39,.45);border-radius:8px;color:var(--cream);font-family:var(--sans);font-size:15px;padding:13px 14px;min-width:0}
+.checkform input::placeholder{color:var(--dim)}
+.checkresult{max-width:560px;margin:18px auto 0;border:1px solid rgba(201,162,39,.4);border-radius:10px;background:rgba(8,12,8,.55);padding:16px 18px;text-align:left}
+.checkresult b{display:block;font-size:17px;letter-spacing:.06em;color:var(--cream)}
+.checkresult span{display:block;margin-top:4px;color:#cbbd97;font-size:14px;line-height:1.6}
+.checkresult.ok{border-color:var(--lime)}
+.checkresult.ok b{color:var(--lime-soft)}
+.checkresult.bad{border-color:#c9542c}
+.checkcounts{text-align:center;margin-top:16px;font-size:11px;letter-spacing:.18em;color:var(--mut);text-transform:uppercase}
