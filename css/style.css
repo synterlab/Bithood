@@ -198,3 +198,13 @@ section{scroll-margin-top:86px}
 #ring .fg{stroke:var(--lime);stroke-linecap:round;stroke-dasharray:138.2;stroke-dashoffset:138.2;fill:none}
 #ring img{position:absolute;inset:0;margin:auto;border-radius:50%}
 @media(min-width:820px){ #ring{bottom:22px} }
+
+/* GTD registry allies grid */
+.allies{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:1120px;margin:30px auto 0}
+@media(min-width:760px){ .allies{grid-template-columns:repeat(4,1fr)} }
+@media(min-width:1060px){ .allies{grid-template-columns:repeat(5,1fr)} }
+.ally{display:block;border:1px solid rgba(201,162,39,.4);border-radius:10px;overflow:hidden;background:rgba(8,12,8,.55);text-decoration:none}
+.ally img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
+.ally .an{display:block;padding:9px 10px 0;color:var(--cream);font-size:13px;font-weight:700;letter-spacing:.05em;line-height:1.35}
+.ally .ah{display:block;padding:1px 10px 10px;color:var(--lime-soft);font-size:11.5px;letter-spacing:.03em}
+.allynote{text-align:center;margin-top:18px;font-size:11px;letter-spacing:.18em;color:var(--mut);text-transform:uppercase}
