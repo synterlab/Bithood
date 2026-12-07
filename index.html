@@ -7,7 +7,7 @@
 <meta property="og:description" content="Bithood is a registry of 4,444 hooded outlaw specimens on Robinhood Chain, graded by Bounty Index. Minting runs on OpenSea in GTD, WL FCFS, and Public phases.">
 <meta property="og:image" content="https://bithood.xyz/img/wall.jpg">
 <link rel="icon" href="img/mark.png">
-<link rel="stylesheet" href="css/style.css?v=1">
+<link rel="stylesheet" href="css/style.css?v=2">
 </head><body>
 <div class="wallbg"></div><canvas id="flies"></canvas>
 <header class="site"><div class="nav">
@@ -34,7 +34,11 @@
     <div><b data-count="3">0</b><span>Phases</span></div>
     <div><b data-count="1">0</b><span>Wall</span></div>
   </div>
-  <figure class="herowall"><img src="img/wall.jpg" alt="A wooden wall covered with gold engraved wanted posters of hooded animal outlaws"></figure>
+  <figure class="herowall"><picture><source media="(max-width:700px)" srcset="img/wall-m.jpg"><img src="img/wall.jpg" alt="A wooden wall covered with gold engraved wanted posters of hooded animal outlaws"></picture></figure>
+  <div class="ticker" aria-hidden="true"><div class="tickerin">
+    <span>Nº 0007 · PICKPOCKET · BI 12 · RECORDED</span><span>Nº 0413 · BANDIT · BI 57 · RECORDED</span><span>Nº 1204 · OUTLAW · BI 83 · RECORDED</span><span>Nº 2210 · PICKPOCKET · BI 04 · RECORDED</span><span>Nº 3109 · BANDIT · BI 66 · RECORDED</span><span>Nº 3981 · OUTLAW · BI 71 · RECORDED</span><span>Nº 4333 · LEGEND · BI 97 · RECORDED</span><span>Nº 4444 · AWAITING A NAME</span>
+    <span>Nº 0007 · PICKPOCKET · BI 12 · RECORDED</span><span>Nº 0413 · BANDIT · BI 57 · RECORDED</span><span>Nº 1204 · OUTLAW · BI 83 · RECORDED</span><span>Nº 2210 · PICKPOCKET · BI 04 · RECORDED</span><span>Nº 3109 · BANDIT · BI 66 · RECORDED</span><span>Nº 3981 · OUTLAW · BI 71 · RECORDED</span><span>Nº 4333 · LEGEND · BI 97 · RECORDED</span><span>Nº 4444 · AWAITING A NAME</span>
+  </div></div>
 </section>
 
 <section id="wall">
@@ -86,7 +90,7 @@
   <p class="sub">One poster on a wall hangs empty, seal already pressed. Write a name or a wallet, and a wall answers back with a Bounty Index of your own.</p>
   <div class="blankgrid">
     <div class="blankwrap"><img src="img/poster-blank.jpg" alt="Blank wanted poster with a lime wax seal">
-      <div class="stampname" id="stampName"></div><div class="stampbi" id="stampBi"></div></div>
+      <div class="stampname" id="stampName"></div><div class="stampbi" id="stampBi"></div><div class="sparks" id="sparks"></div></div>
     <form class="stampform" id="stampForm">
       <p>Every name hashes to a score. Scores 01 to 39 read Pickpocket, 40 to 69 Bandit, 70 to 89 Outlaw, 90 to 99 Legend. Yours is luck, sealed in lime wax.</p>
       <input type="text" id="who" maxlength="42" placeholder="0x… wallet or outlaw name" autocomplete="off">
@@ -114,12 +118,19 @@
       <p>Remaining posters open to any wallet on Robinhood Chain. Price is posted ahead of opening day.</p>
       <div class="meta"><span>Seats <b>2,000</b></span><span>Price <b>Posted pre-open</b></span><span>Limit <b>5 per wallet</b></span></div></div>
   </div>
+  <div class="wallgrid">
+    <h3>One wall, 4,444 nails</h3>
+    <p>Every cell below is one poster. Gold fills first at GTD, lime races in at WL FCFS, parchment opens last at Public.</p>
+    <canvas id="wallGrid" width="520" height="860" aria-label="Grid of 4,444 cells showing phase allocation"></canvas>
+    <div class="gridlegend"><span><i style="background:#c9a227"></i>GTD 444</span><span><i style="background:#ccff00"></i>WL FCFS 2,000</span><span><i style="background:#e9dcc0"></i>Public 2,000</span></div>
+  </div>
   <p style="text-align:center;margin-top:24px"><a class="btn" href="mint.html">How minting works</a></p>
 </section></div>
 
 <figure class="band"><img src="img/king.jpg" alt="A tiny hooded fox prying a glowing lime gem from a crown worn by a sleeping stone king" loading="lazy">
 <figcaption>Accession Nº 004. A crown loses its brightest stone tonight.</figcaption></figure>
 
+<div id="ring" aria-hidden="true"><svg width="52" height="52" viewBox="0 0 52 52"><circle class="bg" cx="26" cy="26" r="22"/><circle class="fg" id="ringFg" cx="26" cy="26" r="22"/></svg><img src="img/mark.png" alt="" width="30" height="30"></div>
 <div class="wrap"><section style="text-align:center">
   <div class="kick">Registry stays open</div>
   <h2 class="title">Your poster is waiting.</h2>
@@ -154,5 +165,5 @@
 </div>
 <div class="legal">BITHOOD is a digital collectibles project. Nothing on this site is financial advice. Mint only through links published on this site and on X at @bithoodNFT_.</div>
 </footer>
-<script src="js/wall.js?v=1"></script>
+<script src="js/wall.js?v=2"></script>
 </body></html>
