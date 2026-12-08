@@ -59,7 +59,7 @@ header.site{position:sticky;top:0;z-index:60;backdrop-filter:blur(12px);backgrou
 }
 @media (prefers-reduced-motion: reduce){ .sitenav,.sitenav a::after,.navtoggle span{transition:none} }
 .btn{display:inline-block;background:linear-gradient(180deg,#dcff70,#a8e02c);color:#1d2f06;font-weight:700;letter-spacing:.14em;
-  font-size:12.5px;padding:11px 18px;border-radius:6px;text-decoration:none;text-transform:uppercase;box-shadow:0 8px 18px rgba(0,0,0,.45);border:0;cursor:pointer}
+  font-size:12.5px;padding:13px 18px;border-radius:6px;text-decoration:none;text-transform:uppercase;box-shadow:0 8px 18px rgba(0,0,0,.45);border:0;cursor:pointer}
 .btn:active{transform:translateY(2px)}
 .btn.ghost{background:transparent;color:var(--lime-soft);border:1px solid rgba(204,255,0,.45);box-shadow:none}
 
