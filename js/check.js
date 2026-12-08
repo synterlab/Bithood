@@ -12,7 +12,7 @@
   load('data/wl.json', function (d) { WL = d; tick(); });
   function tick() {
     if (GTD && WL && counts) {
-      counts.textContent = 'Recorded now: GTD ' + GTD.length + ' of 200 · WL ' + WL.length + ' recorded · One seat per wallet';
+      counts.textContent = 'Recorded now: GTD ' + GTD.length + ' of 444 · WL ' + WL.length + ' recorded · One seat per wallet';
     }
   }
   function show(kind, head, body) {
