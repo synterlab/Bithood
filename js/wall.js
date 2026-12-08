@@ -25,6 +25,16 @@
   }, { threshold: 0.22 }) : null;
   document.querySelectorAll('.poster').forEach(function (p) { if (io) io.observe(p); else p.classList.add('in'); });
 
+  // gentle reveal for story blocks
+  var rio = ('IntersectionObserver' in window) ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.remove('pre'); rio.unobserve(e.target); } });
+  }, { threshold: 0.12 }) : null;
+  document.querySelectorAll('.rv').forEach(function (el) {
+    el.classList.add('pre');
+    if (rio) rio.observe(el); else el.classList.remove('pre');
+  });
+  setTimeout(function () { document.querySelectorAll('.rv.pre').forEach(function (el) { el.classList.remove('pre'); }); }, 2500);
+
   // flip on tap
   document.querySelectorAll('.poster').forEach(function (p) {
     p.addEventListener('click', function () { p.classList.toggle('flipped'); });
