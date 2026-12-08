@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bithood Claim \u00b7 Claim Your $BTH</title>
+<meta name="description" content="Claim $BTH in two waves: a minter airdrop opening today after Public mint, and a class-weighted claim at reveal on 9 December, 11:00 UTC. Each claim carries a small claim fee in WETH.">
+<meta property="og:title" content="Bithood Claim \u00b7 Claim Your $BTH">
+<meta property="og:description" content="Claim $BTH in two waves: a minter airdrop opening today after Public mint, and a class-weighted claim at reveal on 9 December, 11:00 UTC. Each claim carries a small claim fee in WETH.">
+<meta property="og:image" content="https://bithood.xyz/img/wall.jpg">
+<link rel="icon" href="img/mark.png">
+<link rel="stylesheet" href="css/style.css?v=11">
+</head><body>
+<div class="wallbg"></div><canvas id="flies"></canvas>
+<header class="site"><div class="nav">
+  <a class="brand" href="./"><img src="img/mark.png" alt="Bithood mark" width="38" height="38"><b>BITHOOD</b></a>
+  <nav>
+    <a href="collection">Collection</a>
+    <a href="mint">Mint</a>
+    <a href="token">Token</a>
+    <a href="claim">Claim</a>
+    <a href="lore">Lore</a>
+    <a href="about">About</a>
+  </nav>
+  <a class="btn osbtn" href="mint">Mint on OpenSea</a>
+</div></header>
+<main>
+
+<div class="wrap"><div class="pagehead">
+  <div class="kick">Claim</div><h1>Claim Your $BTH</h1>
+  <p class="sub">$BTH allocations land in two waves. Wave one pays minters per poster, on a phase ladder. Wave two pays holders by class weight, once posters reveal.</p>
+</div>
+<section>
+  <h2 class="title">Two Waves</h2>
+  <div class="phases rv">
+    <div class="ph"><h3>Wave 1 <span>Minter airdrop · Opens today</span></h3>
+      <p>Mint a poster in any phase and an allocation waits under your wallet, paid per poster: GTD largest, WL FCFS next, Public last. Wave one opens today, after Public mint opens.</p>
+      <div class="meta"><span>Basis <b>Per poster, by phase</b></span><span>Status <b>Opens today</b></span></div></div>
+    <div class="ph"><h3>Wave 2 <span>Reveal claim · 9 Dec, 11:00 UTC</span></h3>
+      <p>Hold a poster at reveal and a second allocation waits, weighted by class: Legend largest, Outlaw next, Bandit after, Pickpocket base. Wave two opens at reveal, 9 December, 11:00 UTC.</p>
+      <div class="meta"><span>Basis <b>Per poster, by class</b></span><span>Status <b>Opens 9 Dec, 11:00 UTC</b></span></div></div>
+    <div class="ph"><h3>Fees <span>Paid in WETH</span></h3>
+      <p>Each claim carries a small claim fee in WETH. An exact fee figure appears in a claim panel below as each wave opens, before any signature is asked.</p>
+      <div class="meta"><span>Fee <b>Small, in WETH</b></span><span>Shown <b>Before you sign</b></span></div></div>
+  </div>
+</section>
+<section>
+  <h2 class="title">How Claiming Works</h2>
+  <div class="phases rv">
+    <div class="ph"><h3>Step 1 <span>Mint a poster</span></h3><p>Mint on OpenSea in GTD, WL FCFS, or Public. An allocation records against a wallet that mints.</p></div>
+    <div class="ph"><h3>Step 2 <span>Open this page</span></h3><p>Return here once a wave opens. A status line in a claim panel reads open, or opens soon.</p></div>
+    <div class="ph"><h3>Step 3 <span>Connect a same wallet</span></h3><p>Connect a wallet that minted, or a wallet holding your posters. Allocations follow a wallet, never a name.</p></div>
+    <div class="ph"><h3>Step 4 <span>Pay a fee, then claim</span></h3><p>Approve a small claim fee in WETH, sign once, and $BTH lands in your wallet.</p></div>
+  </div>
+</section>
+<section>
+  <h2 class="title">Claim Panel</h2>
+  <p class="sub">Connect a wallet, or paste an address to read allocations without connecting.</p>
+  <div class="claimpanel">
+    <div class="claimstatus" id="claimStatus">Claim opens soon</div>
+    <p class="claimfee" id="claimFeeLine">Fee per claim: a small claim fee in WETH</p>
+    <div class="claimrow"><button class="btn" id="connectBtn" type="button">Connect Wallet</button><span class="claimaddr" id="walletLine">No wallet connected</span></div>
+    <form class="checkform" id="claimCheckForm">
+      <input type="text" id="claimAddr" maxlength="42" placeholder="0x\u2026 wallet address" autocomplete="off" spellcheck="false">
+      <button class="btn ghost" type="submit">Read allocation</button>
+    </form>
+    <div class="claimwave">
+      <h3>Wave 1 \u00b7 Minter airdrop</h3>
+      <p id="wave1Info">Allocation appears here once a wallet is read.</p>
+      <button class="btn" id="claim1Btn" type="button" disabled>Claim wave 1</button>
+    </div>
+    <div class="claimwave">
+      <h3>Wave 2 \u00b7 Reveal claim</h3>
+      <p id="wave2Info">Allocation appears here once a wallet is read.</p>
+      <button class="btn" id="claim2Btn" type="button" disabled>Claim wave 2</button>
+    </div>
+    <p class="claimnote" id="claimNote">Claim buttons wake only once a contract address is published here and a wave is open. Until then, this panel reads allocations only.</p>
+  </div>
+</section>
+<section style="text-align:center">
+  <p class="sub">Claims run only on this page. A claim page anywhere else using a Bithood name is a fake. Official doors: bithood.xyz and X at @bithoodNFT_.</p>
+  <p style="margin-top:20px"><a class="btn ghost" href="token">Read a token chapter</a> <a class="btn ghost" href="mint">Mint on OpenSea</a></p>
+</section></div>
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.13.4/dist/ethers.umd.min.js"></script>
+<script src="js/claim.js?v=1"></script>
+
+</main>
+<div class="mintbar"><div class="t">Mint runs on OpenSea<b>GTD · WL FCFS · Public</b></div><a class="btn" href="mint">Mint</a></div>
+<footer class="site"><div class="foot">
+  <div>
+    <div class="brandline"><img src="img/mark.png" alt="Bithood mark" width="46" height="46"><b>BITHOOD</b></div>
+    <p>A registry of 4,444 hooded outlaws on Robinhood Chain. Every specimen is graded by Bounty Index and filed under Pickpocket, Bandit, Outlaw, or Legend.</p>
+  </div>
+  <div><h4>Project</h4><ul>
+    <li><a href="./">Home</a></li>
+    <li><a href="collection">Collection</a></li>
+    <li><a href="mint">Mint</a></li>
+    <li><a href="token">Token · $BTH</a></li>
+    <li><a href="claim">Claim · $BTH</a></li>
+    <li><a href="lore">Lore</a></li>
+  </ul></div>
+  <div><h4>Legal</h4><ul>
+    <li><a href="about">About</a></li>
+    <li><a href="terms">Terms of Use</a></li>
+    <li><a href="privacy">Privacy Policy</a></li>
+    <li><a href="disclaimer">Disclaimer</a></li>
+  </ul></div>
+  <div><h4>Registry</h4><ul>
+    <li>X · @bithoodNFT_</li>
+    <li><a href="mint">Mint venue · OpenSea</a></li>
+    <li><a href="collection">Chain · Robinhood Chain</a></li>
+  </ul></div>
+</div>
+<div class="legal">BITHOOD is a digital collectibles project. Nothing on this site is financial advice. Mint only through links published on this site and on X at @bithoodNFT_.</div>
+</footer>
+<script src="js/wall.js?v=6"></script>
+</body></html>
