@@ -13,8 +13,8 @@ Each specimen is graded by Bounty Index (01 to 99) into one of four classes.
 ## Mint
 - Venue: OpenSea (SeaDrop), chain: Robinhood Chain
 - Phase 1 GTD: 200 seats, free plus gas, max 1 per wallet, recorded for top buyers across 20 named collections
-- Phase 2 WL FCFS: 2,344 seats, free plus gas, max 1 per wallet, first come first served; wallets recorded through event and collab drop wallet rounds on X race in this same pool
-- Phase 3 Public: 1,900 seats, price posted ahead of opening, max 5 per wallet
+- Phase 2 WL FCFS: 2,344 seats, 0.000144 WETH, max 1 per wallet, first come first served; wallets recorded through event and collab drop wallet rounds on X race in this same pool. Every WL minter holds a guaranteed $BTH airdrop allocation
+- Phase 3 Public: 1,900 seats, $0.90 in WETH, max 5 per wallet. Every Public minter holds a guaranteed $BTH airdrop allocation
 - Eligibility check: https://bithood.xyz/mint#check
 
 ## Token
