@@ -12,7 +12,7 @@
   load('data/wl.json', function (d) { WL = d; tick(); });
   function tick() {
     if (GTD && WL && counts) {
-      counts.textContent = 'Recorded now: GTD ' + GTD.length + ' of 200 · WL ' + WL.length + ' of 444 · One seat per wallet';
+      counts.textContent = 'Recorded now: GTD ' + GTD.length + ' of 200 · WL ' + WL.length + ' recorded · One seat per wallet';
     }
   }
   function show(kind, head, body) {
@@ -31,9 +31,9 @@
     if (GTD.indexOf(a) !== -1) {
       show('ok', 'GTD · Guaranteed seat recorded', 'One mint, free plus gas, inside a GTD window on OpenSea. Stay close to @bithoodNFT_ for drop day and phase times in UTC.');
     } else if (WL.indexOf(a) !== -1) {
-      show('ok', 'WL · Drop wallet seat recorded', 'One mint, free plus gas, inside a WL window on OpenSea. Stay close to @bithoodNFT_ for drop day and phase times in UTC.');
+      show('ok', 'WL FCFS · Waitlist seat recorded', 'One mint, free plus gas, inside a WL FCFS window on OpenSea. Stay close to @bithoodNFT_ for drop day and phase times in UTC.');
     } else {
-      show('no', 'Not recorded', 'No GTD or WL seat under this wallet yet. Rounds run on X at @bithoodNFT_; WL FCFS and Public phases still stand ahead.');
+      show('no', 'Not recorded', 'No GTD or WL FCFS seat under this wallet yet. Rounds run on X at @bithoodNFT_; WL FCFS and Public phases still stand ahead.');
     }
   });
 })();
