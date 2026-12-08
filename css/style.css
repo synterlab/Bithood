@@ -266,3 +266,7 @@ figure img,.herowall img{animation:imgin .8s ease both}
 *{-webkit-tap-highlight-color:transparent}
 @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} body,figure img,.herowall img{animation:none} }
 .tokenband{text-align:center;border:1px solid rgba(204,255,0,.35);border-radius:12px;padding:40px 22px;background:linear-gradient(180deg,rgba(204,255,0,.05),rgba(8,12,8,.4))}
+.gtdcard{border:1px solid rgba(201,162,39,.55);border-radius:12px;padding:30px 26px;margin:28px 0;background:linear-gradient(180deg,rgba(201,162,39,.07),rgba(8,12,8,.4))}
+.gtdcard p{color:#d8c491;font-size:16.5px;line-height:1.65;margin-top:12px}
+.gtdcard .meta{display:flex;gap:14px 26px;flex-wrap:wrap;margin-top:18px;border-top:1px dashed rgba(201,162,39,.35);padding-top:16px;font-size:13px;letter-spacing:.14em;color:#9db38a}
+.gtdcard .meta b{color:#f3e5bd}
