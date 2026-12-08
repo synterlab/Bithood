@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bithood Token · $BTH Utility After Mint</title>
-<meta name="description" content="BTH is a utility token planned for a Bithood registry on Robinhood Chain: register a poster, earn treasury payouts by class weight, Pickpocket 1x, Bandit 2x, Outlaw 3x, Legend 5x.">
-<meta property="og:title" content="Bithood Token · $BTH Utility After Mint">
-<meta property="og:description" content="BTH is a utility token planned for a Bithood registry on Robinhood Chain: register a poster, earn treasury payouts by class weight, Pickpocket 1x, Bandit 2x, Outlaw 3x, Legend 5x.">
+<title>Bithood Token · $BTH on RobinWifHat</title>
+<meta name="description" content="BTH is a utility token for a Bithood registry on Robinhood Chain, minted on RobinWifHat with a supply of one billion. Two claim waves pay minters and holders; registered posters earn treasury payouts by class weight.">
+<meta property="og:title" content="Bithood Token · $BTH on RobinWifHat">
+<meta property="og:description" content="BTH is a utility token for a Bithood registry on Robinhood Chain, minted on RobinWifHat with a supply of one billion. Two claim waves pay minters and holders; registered posters earn treasury payouts by class weight.">
 <meta property="og:image" content="https://bithood.xyz/img/wall.jpg">
 <link rel="icon" href="img/mark.png">
-<link rel="stylesheet" href="css/style.css?v=10">
+<link rel="stylesheet" href="css/style.css?v=11">
 </head><body>
 <div class="wallbg"></div><canvas id="flies"></canvas>
 <header class="site"><div class="nav">
@@ -16,6 +16,7 @@
     <a href="collection">Collection</a>
     <a href="mint">Mint</a>
     <a href="token">Token</a>
+    <a href="claim">Claim</a>
     <a href="lore">Lore</a>
     <a href="about">About</a>
   </nav>
@@ -24,16 +25,44 @@
 <main>
 
 <div class="wrap"><div class="pagehead">
-  <div class="kick">Token</div><h1>Utility, After a Wall Fills</h1>
-  <p class="sub">BTH is a utility token planned for a Bithood registry. Mint phases run first, in full. Only after a final poster is claimed does a token chapter open: registration, class weight, and a treasury shared by registered posters.</p>
+  <div class="kick">Token</div><h1>A Coin for a Registry</h1>
+  <p class="sub">$BTH is a utility token for a Bithood registry on Robinhood Chain, minted on RobinWifHat, a public launchpad. Supply is one billion. $BTH launches today, after Public mint opens, and minters plus holders claim guaranteed allocations in two waves.</p>
 </div>
+<section>
+  <h2 class="title">Two Claim Waves</h2>
+  <div class="phases rv">
+    <div class="ph"><h3>Claim 1 <span>Minter airdrop · Opens today</span></h3>
+      <p>Mint a poster in any phase and an allocation waits under your wallet, paid per poster on a phase ladder: GTD largest, WL FCFS next, Public last. Claim 1 opens today, after Public mint opens.</p>
+      <div class="meta"><span>Basis <b>Per poster, by phase</b></span><span>Fee <b>Small, in WETH</b></span></div></div>
+    <div class="ph"><h3>Claim 2 <span>Reveal claim · 9 Dec, 11:00 UTC</span></h3>
+      <p>Hold a poster at reveal and a second allocation waits, weighted by class: Legend largest, Outlaw next, Bandit after, Pickpocket base. Claim 2 opens at reveal, 9 December, 11:00 UTC.</p>
+      <div class="meta"><span>Basis <b>Per poster, by class</b></span><span>Fee <b>Small, in WETH</b></span></div></div>
+    <div class="ph"><h3>Fees <span>Shown before you sign</span></h3>
+      <p>Each claim carries a small claim fee in WETH. An exact fee figure appears on a Claim page as each wave opens, before any signature is asked.</p>
+      <div class="meta"><span>Fee <b>Small, in WETH</b></span><span>Paid <b>At claim time</b></span></div></div>
+  </div>
+  <p style="text-align:center;margin-top:22px"><a class="btn" href="claim">Open a Claim page</a></p>
+</section>
+<section>
+  <h2 class="title">How Claiming Works</h2>
+  <div class="phases rv">
+    <div class="ph"><h3>Step 1 <span>Mint a poster</span></h3>
+      <p>Mint on OpenSea in GTD, WL FCFS, or Public. An allocation records against a wallet that mints.</p></div>
+    <div class="ph"><h3>Step 2 <span>Open a Claim page</span></h3>
+      <p>Return to a Claim page once a wave opens. A status line there reads open, or opens soon.</p></div>
+    <div class="ph"><h3>Step 3 <span>Connect a same wallet</span></h3>
+      <p>Connect a wallet that minted, or a wallet holding your posters. Allocations follow a wallet.</p></div>
+    <div class="ph"><h3>Step 4 <span>Pay a fee, then claim</span></h3>
+      <p>Approve a small claim fee in WETH, sign once, and $BTH lands in your wallet.</p></div>
+  </div>
+</section>
 <section>
   <h2 class="title">A Loop in Four Moves</h2>
   <div class="phases rv">
     <div class="ph"><h3>Step 1 <span>Mint a poster</span></h3>
       <p>A poster enters a registry through GTD, WL FCFS, or Public phases on OpenSea. Mint revenue and royalties stay exactly as published on a Mint page.</p></div>
-    <div class="ph"><h3>Step 2 <span>Register with BTH</span></h3>
-      <p>Every poster starts dormant. A holder registers a poster with BTH, and a poster wakes: eligible for treasury payouts for as long as registration stands.</p></div>
+    <div class="ph"><h3>Step 2 <span>Register by burning BTH</span></h3>
+      <p>Every poster starts dormant. A holder burns a fixed amount of $BTH to register a poster, and a poster wakes: eligible for treasury payouts for as long as registration stands.</p></div>
     <div class="ph"><h3>Step 3 <span>Earn by class weight</span></h3>
       <p>Treasury payouts split by class weight, never by luck. A higher Bounty Index carries a heavier share.</p></div>
     <div class="ph"><h3>Step 4 <span>A trade resets a poster</span></h3>
@@ -54,7 +83,7 @@
   <h2 class="title">A Treasury With a Job</h2>
   <div class="phases rv">
     <div class="ph"><h3>Filled <span>By a registry itself</span></h3>
-      <p>A share of registry royalties and BTH trading fees flows into a treasury. A share percentage is published before token opening day.</p></div>
+      <p>Fifty percent of registry royalties, plus $BTH trading fees, flow into a treasury.</p></div>
     <div class="ph"><h3>Put to work <span>Sweeps, held to a target</span></h3>
       <p>Treasury funds sweep high-opportunity assets on Robinhood Chain and hold each position to a published target.</p></div>
     <div class="ph"><h3>Paid out <span>To registered posters only</span></h3>
@@ -62,14 +91,14 @@
   </div>
 </section>
 <section>
-  <h2 class="title">Opening Terms</h2>
+  <h2 class="title">Locked Terms</h2>
   <div class="phases rv">
-    <div class="ph"><h3>Status <span>Planned</span></h3><p>Token chapter opens only after a final mint phase closes. Mint comes first, always.</p></div>
-    <div class="ph"><h3>Launch <span>Robinhood Chain</span></h3><p>Launch is planned through RobinWifHat, a public launchpad on Robinhood Chain. Supply and a registration cost in BTH are published before opening day.</p></div>
-    <div class="ph"><h3>Airdrop <span>Guaranteed for paid phases</span></h3><p>Every WL FCFS and Public minter holds a guaranteed BTH allocation, claimable when a token chapter opens.</p></div>
-    <div class="ph"><h3>Warning <span>Read twice</span></h3><p>No BTH token exists today. Any token using a Bithood name before an announcement on this site and on X at @bithoodNFT_ is a fake.</p></div>
+    <div class="ph"><h3>Status <span>Launching today</span></h3><p>$BTH launches today on RobinWifHat, after Public mint opens. Mint phases still run first in a day: GTD, WL FCFS, Public, then a token.</p></div>
+    <div class="ph"><h3>Supply <span>One billion</span></h3><p>Supply is 1,000,000,000 $BTH, minted once on RobinWifHat on Robinhood Chain. No second mint follows.</p></div>
+    <div class="ph"><h3>Claims <span>Two waves</span></h3><p>Wave one pays minters per poster on a phase ladder, GTD largest. Wave two pays holders by class weight at reveal, Legend largest. Each claim carries a small claim fee in WETH.</p></div>
+    <div class="ph"><h3>Warning <span>Read twice</span></h3><p>Claim and trade only through links published on this site and on X at @bithoodNFT_. Any $BTH token or claim page announced anywhere else is a fake.</p></div>
   </div>
-  <p style="text-align:center;margin-top:26px"><a class="btn" href="mint">Mint on OpenSea</a> <a class="btn ghost" href="mint#check">Check eligibility</a></p>
+  <p style="text-align:center;margin-top:26px"><a class="btn" href="mint">Mint on OpenSea</a> <a class="btn ghost" href="claim">Claim $BTH</a></p>
 </section></div>
 
 </main>
@@ -84,6 +113,7 @@
     <li><a href="collection">Collection</a></li>
     <li><a href="mint">Mint</a></li>
     <li><a href="token">Token · $BTH</a></li>
+    <li><a href="claim">Claim · $BTH</a></li>
     <li><a href="lore">Lore</a></li>
   </ul></div>
   <div><h4>Legal</h4><ul>
