@@ -6,7 +6,7 @@
 - Chain: Robinhood Chain
 - Mint venue: OpenSea (SeaDrop)
 - Classes: Pickpocket (BI 01-39, 2,222), Bandit (BI 40-69, 1,333), Outlaw (BI 70-89, 778), Legend (BI 90-99, 111)
-- Phases: GTD 200 free plus gas; WL FCFS 2,344 at 0.000144 WETH; Public 1,900 at $0.90 in WETH; WL and Public minters hold a guaranteed $BTH airdrop allocation
+- Phases: GTD 444 free plus gas; WL FCFS 1,500 at 0.000144 WETH; Public 2,500 at $0.90 in WETH; WL and Public minters hold a guaranteed $BTH airdrop allocation
 - Token: $BTH utility planned after mint phases close; any unannounced BTH token is a scam.
 
 ## Pages
