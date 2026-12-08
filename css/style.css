@@ -265,3 +265,4 @@ figure img,.herowall img{animation:imgin .8s ease both}
 ::selection{background:#ccff00;color:#14230a}
 *{-webkit-tap-highlight-color:transparent}
 @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} body,figure img,.herowall img{animation:none} }
+.tokenband{text-align:center;border:1px solid rgba(204,255,0,.35);border-radius:12px;padding:40px 22px;background:linear-gradient(180deg,rgba(204,255,0,.05),rgba(8,12,8,.4))}
