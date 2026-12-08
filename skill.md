@@ -19,7 +19,7 @@ Each specimen is graded by Bounty Index (01 to 99) into one of four classes.
 
 ## Token
 - $BTH: a utility token minted on RobinWifHat, a public launchpad on Robinhood Chain. Supply: 1,000,000,000. $BTH launches on mint day, after Public mint opens.
-- Claim wave 1, minter airdrop: opens on mint day after Public mint opens. Paid per poster on a phase ladder: GTD largest, WL FCFS next, Public last.
+- Claim wave 1, minter airdrop: opens at reveal, 9 December, 11:00 UTC, alongside claim wave 2. Paid per poster on a phase ladder: GTD largest, WL FCFS next, Public last.
 - Claim wave 2, reveal claim: opens at reveal, 9 December, 11:00 UTC. Paid per poster by class weight: Legend largest, Outlaw next, Bandit after, Pickpocket base.
 - Each claim carries a small claim fee paid in WETH. An exact fee figure is shown on a claim page as each wave opens.
 - Claim page: https://bithood.xyz/claim
