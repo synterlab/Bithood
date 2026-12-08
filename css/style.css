@@ -253,3 +253,15 @@ input[type=text]{transition:border-color .25s ease}
 
 .osbtn{white-space:nowrap}
 @media(max-width:560px){.osbtn{font-size:12px;padding:9px 13px}}
+
+/* smoothness pass */
+html{scroll-behavior:smooth}
+body{animation:pagein .45s ease both}
+@keyframes pagein{from{opacity:0}to{opacity:1}}
+a,button,input{transition:color .25s ease,background-color .25s ease,border-color .25s ease,box-shadow .25s ease,transform .25s ease}
+nav a{transition:color .25s ease}
+figure img,.herowall img{animation:imgin .8s ease both}
+@keyframes imgin{from{opacity:.2}to{opacity:1}}
+::selection{background:#ccff00;color:#14230a}
+*{-webkit-tap-highlight-color:transparent}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} body,figure img,.herowall img{animation:none} }
