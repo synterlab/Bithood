@@ -7,13 +7,14 @@
 - Mint venue: OpenSea (SeaDrop)
 - Classes: Pickpocket (BI 01-39, 2,222), Bandit (BI 40-69, 1,333), Outlaw (BI 70-89, 778), Legend (BI 90-99, 111)
 - Phases: GTD 444 free plus gas; WL FCFS 1,500 at 0.000144 WETH; Public 2,500 at $0.90 in WETH; WL and Public minters hold a guaranteed $BTH airdrop allocation
-- Token: $BTH utility planned after mint phases close; any unannounced BTH token is a scam.
+- Token: $BTH, minted on RobinWifHat on Robinhood Chain, supply 1,000,000,000, launching on mint day after Public mint opens; two claim waves (minter airdrop by phase ladder, reveal claim by class weight); any unannounced BTH token is a scam.
 
 ## Pages
 - Home: https://bithood.xyz/
 - Collection: https://bithood.xyz/collection
 - Mint: https://bithood.xyz/mint
 - Token: https://bithood.xyz/token
+- Claim: https://bithood.xyz/claim
 - Lore: https://bithood.xyz/lore
 - About: https://bithood.xyz/about
 - X: https://x.com/bithoodNFT_
