@@ -220,3 +220,32 @@ section{scroll-margin-top:86px}
 .checkresult.ok b{color:var(--lime-soft)}
 .checkresult.bad{border-color:#c9542c}
 .checkcounts{text-align:center;margin-top:16px;font-size:11px;letter-spacing:.18em;color:var(--mut);text-transform:uppercase}
+
+/* v3 upgrade: story flow, smooth motion, mobile polish */
+.prologue{max-width:680px;margin:0 auto;text-align:center}
+.prologue p{font-family:var(--serif);font-style:italic;font-size:clamp(16.5px,4.4vw,19px);line-height:1.75;color:#d8c491;margin-top:14px}
+.prologue p::first-letter{font-style:normal;font-weight:900;font-size:2.5em;color:var(--gold);line-height:.85;padding-right:4px}
+.rv{transition:opacity .8s ease,transform .8s ease}
+.rv.pre{opacity:0;transform:translateY(16px)}
+.btn{transition:transform .18s ease,box-shadow .25s ease}
+.ally{transition:transform .35s ease,border-color .35s ease}
+.phases .ph{transition:background .3s ease}
+input[type=text]{transition:border-color .25s ease}
+@media(hover:hover){
+  .btn:hover{transform:translateY(-1px)}
+  .ally:hover{transform:translateY(-3px);border-color:var(--lime)}
+  .phases .ph:hover{background:rgba(204,255,0,.03)}
+}
+@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.hero h1{animation:rise .8s ease .05s both}
+.hero .lede{animation:rise .8s ease .15s both}
+.hero .cta{animation:rise .8s ease .25s both}
+.hero .stats{animation:rise .8s ease .35s both}
+@media(max-width:560px){ .hero .cta .btn{flex:1 1 148px;text-align:center} }
+@media (prefers-reduced-motion: reduce){
+  .rv{transition:none}
+  .tickerin{animation:none}
+  .poster.in{animation:none}
+  .hero .mark{animation:none}
+  .hero h1,.hero .lede,.hero .cta,.hero .stats{animation:none}
+}
