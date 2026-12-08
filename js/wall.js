@@ -162,3 +162,24 @@
     }, { threshold: 0.3 }) : null;
     if (gio) gio.observe(wg); else draw(TOTAL);
   }
+
+  // site nav menu
+  (function () {
+    var btn = document.getElementById('navToggle');
+    var nav = document.getElementById('siteNav');
+    if (!btn || !nav) return;
+    function close() { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
+      var open = nav.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function (e) {
+      if (e.target && e.target.closest && e.target.closest('a')) close();
+    });
+    document.addEventListener('click', function (e) {
+      if (nav.classList.contains('open') && !(e.target && e.target.closest && e.target.closest('header.site'))) close();
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+    addEventListener('resize', function () { if (innerWidth >= 820) close(); });
+  })();
