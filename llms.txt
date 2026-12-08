@@ -11,8 +11,8 @@
 
 ## Pages
 - Home: https://bithood.xyz/
-- Collection: https://bithood.xyz/collection.html
-- Mint: https://bithood.xyz/mint.html
-- Lore: https://bithood.xyz/lore.html
-- About: https://bithood.xyz/about.html
+- Collection: https://bithood.xyz/collection
+- Mint: https://bithood.xyz/mint
+- Lore: https://bithood.xyz/lore
+- About: https://bithood.xyz/about
 - X: https://x.com/bithoodNFT_
