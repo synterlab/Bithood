@@ -249,3 +249,6 @@ input[type=text]{transition:border-color .25s ease}
   .hero .mark{animation:none}
   .hero h1,.hero .lede,.hero .cta,.hero .stats{animation:none}
 }
+
+.osbtn{white-space:nowrap}
+@media(max-width:560px){.osbtn{font-size:12px;padding:9px 13px}}
