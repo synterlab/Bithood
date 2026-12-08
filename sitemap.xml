@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://bithood.xyz/</loc></url>
-<url><loc>https://bithood.xyz/collection.html</loc></url>
-<url><loc>https://bithood.xyz/mint.html</loc></url>
-<url><loc>https://bithood.xyz/lore.html</loc></url>
-<url><loc>https://bithood.xyz/about.html</loc></url>
-<url><loc>https://bithood.xyz/terms.html</loc></url>
-<url><loc>https://bithood.xyz/privacy.html</loc></url>
-<url><loc>https://bithood.xyz/disclaimer.html</loc></url>
+<url><loc>https://bithood.xyz/collection</loc></url>
+<url><loc>https://bithood.xyz/mint</loc></url>
+<url><loc>https://bithood.xyz/lore</loc></url>
+<url><loc>https://bithood.xyz/about</loc></url>
+<url><loc>https://bithood.xyz/terms</loc></url>
+<url><loc>https://bithood.xyz/privacy</loc></url>
+<url><loc>https://bithood.xyz/disclaimer</loc></url>
 </urlset>
